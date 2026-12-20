@@ -1,2 +1,2 @@
 # mahi-trading-company
-Mahi Trading Company — construction company in Sector 150, Noida
+Mahi Trading Company — construction company based in Faridabad.
